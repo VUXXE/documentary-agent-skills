@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.env
+.env*
+skills/kaz-documentary/resources/maps/world_8k_master.png
+skills/kaz-documentary/resources/maps/world_8k_sepia.png
+skills/kaz-documentary/resources/maps/world_8k_meta.json
+skills/kaz-documentary/resources/brand/
